@@ -35,4 +35,4 @@ Dataset never available online were excluded from the dataset
 
 ##  Variables include:
 
-db_id,resource_name,first_publication,last_publication,available_2024
+db_id,resource_name,first_publication,last_publication,available_2024,Nb_of_articles
